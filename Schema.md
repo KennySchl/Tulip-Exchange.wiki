@@ -1,0 +1,43 @@
+# Postgres Database Schema
+## `users`
+| column name     	| data type 	| details                   	|
+|-----------------	|-----------	|---------------------------	|
+| `id`              	| integer   	| not null, PK              	|
+| `email`           	| string    	| not null, indexed, unique 	|
+| `password_digest` 	| string    	| not null                  	|
+| `ssn_digest`      	| string    	| not null                  	|
+| `phone_number`    	| integer   	| not null                  	|
+| `date_of_birth`   	| string    	| not null                  	|
+| `citizenship`     	| string    	| not null                  	|
+| `balance`         	| decimal   	| not null                  	|
+| `session_token`   	| string    	| not null, indexed, unique  	|
+| `created_at`     	| datetime  	| not null                  	|
+| `updated_at`      	| datetime  	| not null                  	|
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+## `assets`
+| column name     	| data type 	| details                   	|
+|-----------------	|-----------	|---------------------------	|
+| `symbol`           	| string    	| not null, indexed, unique, PK	|
+| `name`           	| string    	| not null, indexed, unique 	|
+| `created_at`     	| datetime  	| not null                  	|
+| `updated_at`      	| datetime  	| not null                  	|
+* index on `symbol, unique: true`
+* index on `name, unique: true`
+## `watchlist_items`
+| column name     	| data type 	| details                   	|
+|-----------------	|-----------	|---------------------------	|
+| `symbol`           	| string    	| not null, indexed, unique, PK	|
+| `watchlist_id`        | integer    	| not null, FK          	|
+| `created_at`     	| datetime  	| not null                  	|
+| `updated_at`      	| datetime  	| not null                  	|
+* index on `symbol, unique: true`
+## `watchlists`
+| column name     	| data type 	| details                   	|
+|-----------------	|-----------	|---------------------------	|
+| `id`           	| integer   	| not null, PK           	|
+| `name`           	| string    	| not null, indexed, unique 	|
+| `user_id`           	| integer    	| not null, FK           	|
+| `created_at`     	| datetime  	| not null                  	|
+| `updated_at`      	| datetime  	| not null                  	|
+* index on `name, unique: true`
