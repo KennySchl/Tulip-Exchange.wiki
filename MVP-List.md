@@ -24,3 +24,5 @@ Tulip Exchange, a Robinhood clone. A financial application that allows you to bu
     * List of stock prices. Can create edit and delete lists.
 1. **Asset/Stock Search (1 Day)**
     * Search by name, stock code and shows dropdown list.
+1. **Bonus**
+    * Adding options, and cryptocurrencies.
