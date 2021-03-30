@@ -3,8 +3,8 @@ Welcome to the Tulip-Exchange wiki!
 # Tulip Exchange Design Documents
 Tulip Exchange Live
 
-* MVP List
-* Schema
+* [MVP List](https://github.com/KennySchl/Tulip-Exchange/wiki/MVP-List)
+* [Schema](https://github.com/KennySchl/Tulip-Exchange/wiki/Schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
