@@ -4,6 +4,8 @@
 |-----------------	|-----------	|---------------------------	|
 | `id`              	| integer   	| not null, PK              	|
 | `email`           	| string    	| not null, indexed, unique 	|
+| `first_name`         	| string    	| not null,             	|
+| `last_name`          	| string    	| not null,             	|
 | `password_digest` 	| string    	| not null                  	|
 | `ssn_digest`      	| string    	| not null                  	|
 | `phone_number`    	| integer   	| not null                  	|
