@@ -7,7 +7,7 @@
 | `password_digest` 	| string    	| not null                  	|
 | `ssn_digest`      	| string    	| not null                  	|
 | `phone_number`    	| integer   	| not null                  	|
-| `date_of_birth`   	| string    	| not null                  	|
+| `date_of_birth`   	| date   	| not null                  	|
 | `citizenship`     	| string    	| not null                  	|
 | `balance`         	| decimal   	| not null                  	|
 | `session_token`   	| string    	| not null, indexed, unique  	|
@@ -18,7 +18,8 @@
 ## `assets`
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
-| `symbol`           	| string    	| not null, indexed, unique, PK	|
+| `id`              	| integer   	| not null, PK              	|
+| `symbol`           	| string    	| not null, indexed, unique	|
 | `name`           	| string    	| not null, indexed, unique 	|
 | `created_at`     	| datetime  	| not null                  	|
 | `updated_at`      	| datetime  	| not null                  	|
