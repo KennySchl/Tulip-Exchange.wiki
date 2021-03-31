@@ -28,11 +28,13 @@
 ## `watchlist_items`
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
-| `symbol`           	| string    	| not null, indexed, unique, PK	|
-| `watchlist_id`        | integer    	| not null, FK          	|
+| `id`              	| integer   	| not null, PK              	|
+| `symbol_id`          	| string    	| not null, indexed, unique, FK	|
+| `watchlist_id`        | integer    	| not null, indexed, unique, FK |
 | `created_at`     	| datetime  	| not null                  	|
 | `updated_at`      	| datetime  	| not null                  	|
-* index on `symbol, unique: true`
+* index on `symbol_id, unique: true`
+* index on `watchlist_id, unique: true`
 ## `watchlists`
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
