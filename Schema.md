@@ -35,6 +35,8 @@
 | `updated_at`      	| datetime  	| not null                  	|
 * index on `symbol_id, unique: true`
 * index on `watchlist_id, unique: true`
+* `symbol_id` references `assets`
+* `watchlist_id` references `watchlists`
 ## `watchlists`
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
@@ -44,3 +46,4 @@
 | `created_at`     	| datetime  	| not null                  	|
 | `updated_at`      	| datetime  	| not null                  	|
 * index on `name, unique: true`
+* `user_id` references `users`
