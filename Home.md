@@ -6,5 +6,5 @@ Tulip Exchange Live
 * [MVP List](https://github.com/KennySchl/Tulip-Exchange/wiki/MVP-List)
 * [Schema](https://github.com/KennySchl/Tulip-Exchange/wiki/Schema)
 * [Sample State](https://github.com/KennySchl/Tulip-Exchange/wiki/Sample-State)
-* Frontend routes and components
+* [Frontend routes](https://github.com/KennySchl/Tulip-Exchange/wiki/Frontend-Routes)
 * Backend routes
