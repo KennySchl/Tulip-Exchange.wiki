@@ -1,0 +1,19 @@
+* `/`
+  * `splash`
+* `/login`
+  * `sessionForm`
+* `/signup`
+  * `sessionForm`
+* `/account`
+  * `userBalance`
+  * `orderHistory`
+* `/portfolio`
+  * `/lists/:listId`
+    * `listIndex`
+      * `listItem`
+  * `/news/:newsId`
+    * `newsIndex`
+      * `newsItem`
+  * `/stocks/:stock_symbol`
+    * `stockShow`
+
