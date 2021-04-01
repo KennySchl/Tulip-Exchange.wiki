@@ -17,7 +17,7 @@
 | `updated_at`      	| datetime  	| not null                  	|
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-## `assets`
+## `stocks`
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
 | `id`              	| integer   	| not null, PK              	|
