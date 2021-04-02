@@ -27,11 +27,11 @@
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
 | `id`              	| integer   	| not null, PK              	|
-| `symbol_id`          	| string    	| not null, indexed, unique, FK	|
+| `stocks_id`          	| integer   	| not null, indexed, unique, FK	|
 | `watchlist_id`        | integer    	| not null, indexed, unique, FK |
 | `created_at`     	| datetime  	| not null                  	|
 | `updated_at`      	| datetime  	| not null                  	|
-* index on `symbol_id, unique: true`
+* index on `stocks_id, unique: true`
 * index on `watchlist_id, unique: true`
 * `symbol_id` references `assets`
 * `watchlist_id` references `watchlists`
