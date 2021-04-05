@@ -1,5 +1,7 @@
 * `/`
   * `splash`
+  * `newsIndex`
+  * `newsItem`
 * `/login`
   * `sessionForm`
 * `/signup`
@@ -11,9 +13,6 @@
   * `/lists/:listId`
     * `listIndex`
       * `listItem`
-  * `/news/:newsId`
-    * `newsIndex`
-      * `newsItem`
   * `/stocks/:stock_symbol`
     * `stockShow`
 
