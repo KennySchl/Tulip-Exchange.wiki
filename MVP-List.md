@@ -9,13 +9,13 @@ Tulip Exchange, a Robinhood clone. A financial application that allows you to bu
         1. Looking at dashboard or portfolio
 1. **Asset/Stock Detail (2 Days)**
     * Shows names of Stock, price, change in price today and after hours. Company about. Related lists, and news, analyst ratings, quarterly earnings, and "people also own"
+1. **Asset/Stock Search (1 Day)**
+    * Search by name, stock code and shows dropdown list.
 1. **Dashboard/Portfolio (3 Days)**
     * Dashboard includes popular lists (lists of stock prices), financial news, "top movers" highlighting biggest changes in stock prices of the day.
     * Account shows total portfolio value, banking (linked accounts and completed transfers), recurring (empty), history (order history), documents (monthly account statements), free stocks referral link to invite friends, settings (investment profile)
 1. **Watchlist (2 Days)**
     * List of stock prices. Can create edit and delete lists.
-1. **Asset/Stock Search (1 Day)**
-    * Search by name, stock code and shows dropdown list.
 1. **Production README (.5 Days)**
 1. **Bonus**
     * Simulate trading, order history, order types.
