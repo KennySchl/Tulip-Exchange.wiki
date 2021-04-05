@@ -33,9 +33,11 @@
     },
     watchLists: {
       name: "My First List",
+      stock_ids: [1,2,3]
     },
     {
-      name: "Technology"
+      name: "Technology",
+      stock_ids: [4,5]
     },
   },
   errors: {
