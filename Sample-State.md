@@ -21,7 +21,7 @@
         balance: 275430221.56,
       },
     },
-    assets: {
+    stocks: {
       11: {
         symbol: "AAPL",
         name: "Apple Inc.",       
