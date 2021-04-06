@@ -1,7 +1,7 @@
 ```javascript
 {
   entities: {
-    user: {
+    users: {
       1: {
         id: 1,
         first_name: "John",
