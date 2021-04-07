@@ -1,7 +1,7 @@
 Welcome to the Tulip-Exchange wiki!
 
 # Tulip Exchange Design Documents
-Tulip Exchange Live
+[Tulip Exchange Live](https://tulip-exchange.herokuapp.com/)
 
 * [MVP List](https://github.com/KennySchl/Tulip-Exchange/wiki/MVP-List)
 * [Schema](https://github.com/KennySchl/Tulip-Exchange/wiki/Schema)
